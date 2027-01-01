@@ -1,5 +1,5 @@
 {
-  "generated_at": "2027-01-01T15:31:53.743Z",
+  "generated_at": "2027-01-01T16:57:46.348Z",
   "items": {
     "intuition:fair-share": {
       "kind": "intuition",
@@ -39,6 +39,17 @@
       "last_pushed_at": "2027-01-01T15:31:52.753Z",
       "language": "python",
       "lines": 16
+    },
+    "math:155": {
+      "kind": "math",
+      "id": "155",
+      "title": "The Fourier Transform and the Convolution Theorem",
+      "difficulty": "medium",
+      "category": "Deep Learning Theory",
+      "url": "https://www.deep-ml.com/math-problems/155",
+      "path": "math/0155-the-fourier-transform-and-the-convolution-theorem",
+      "first_solved_at": "2027-01-01T16:57:45.578Z",
+      "last_pushed_at": "2027-01-01T16:57:45.578Z"
     }
   }
 }
